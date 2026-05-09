@@ -1,0 +1,25 @@
+{
+  "name": "cloud-price-compare-backend",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-emr": "^3.760.0",
+    "@aws-sdk/client-s3": "^3.760.0",
+    "@aws-sdk/lib-storage": "^3.760.0",
+    "@aws-sdk/s3-request-presigner": "^3.760.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.8.2",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
